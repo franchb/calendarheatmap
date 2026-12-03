@@ -1,5 +1,5 @@
 module github.com/nikolaydubina/calendarheatmap
 
-go 1.14
+go 1.25.0
 
-require golang.org/x/image v0.18.0
+require golang.org/x/image v0.41.0
